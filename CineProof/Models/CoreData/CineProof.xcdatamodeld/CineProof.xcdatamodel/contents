@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="21754" systemVersion="22D68" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="WatchedCard" representedClassName="WatchedCard" syncable="YES">
+        <attribute name="auditorium" optional="YES" attributeType="String"/>
+        <attribute name="cinemaName" optional="YES" attributeType="String"/>
+        <attribute name="dedupeConfidence" optional="YES" attributeType="String"/>
+        <attribute name="filmProvider" optional="YES" attributeType="String"/>
+        <attribute name="filmProviderID" optional="YES" attributeType="String"/>
+        <attribute name="filmTitleCanonical" optional="YES" attributeType="String"/>
+        <attribute name="filmTitleOCR" optional="YES" attributeType="String"/>
+        <attribute name="id" optional="YES" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="imageHash" optional="YES" attributeType="String"/>
+        <attribute name="posterImagePath" optional="YES" attributeType="String"/>
+        <attribute name="rawOCRText" optional="YES" attributeType="String"/>
+        <attribute name="releaseYear" optional="YES" attributeType="Integer 32" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="scanDateISO" optional="YES" attributeType="String"/>
+        <attribute name="seat" optional="YES" attributeType="String"/>
+        <attribute name="showtimeISO" optional="YES" attributeType="String"/>
+        <attribute name="ticketImagePath" optional="YES" attributeType="String"/>
+        <attribute name="ticketSerialNormalized" optional="YES" attributeType="String"/>
+        <attribute name="ticketSerialRaw" optional="YES" attributeType="String"/>
+        <uniquenessConstraints>
+            <uniquenessConstraint>
+                <constraint value="id"/>
+            </uniquenessConstraint>
+        </uniquenessConstraints>
+    </entity>
+</model>
